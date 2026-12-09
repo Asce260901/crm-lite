@@ -1,31 +1,30 @@
 # CRM Lite
 
-A lightweight Customer Relationship Management (CRM) web app built with vanilla JavaScript and HTML. Designed to help small businesses track customers, log interactions, and manage basic sales workflows without needing a backend.
+A small JavaScript script that models a customer list the way a simple CRM would. It adds, removes, and updates customer records, tracks each customer's purchases, and prints a summary. It runs in the console and has no web interface.
 
-## Features
+## What It Does
 
-- Add and manage customer records
-- Log customer interactions and notes
-- Search and filter customer data
-- Simple, no-framework interface using vanilla JS
+- Stores customers as objects (full name, email, purchases)
+- Adds a new customer, removes a customer, and updates an email
+- Adds a purchase to an existing customer
+- Prints each customer with their email and total number of purchases
 
-## Technologies Used
+## Skills Used
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+- **JavaScript (ES6+)** - arrays of objects, `push`, `shift`, property updates
+- **Iteration** - `forEach` with template literals to build report lines
+- **Data modeling** - representing business records as structured data
+- **Node.js** - running JavaScript outside the browser
 
 ## How to Run
 
-1. Clone the repository:
 ```bash
 git clone https://github.com/Asce260901/crm-lite.git
+cd crm-lite
+node cc_3a.js
 ```
-2. Open `index.html` in your browser — no build step required.
 
-## What I Learned
-
-Building this project helped me understand how to manage state in a web application without a framework, structure modular JavaScript functions, and create a clean UI using only HTML and CSS. It also reinforced the importance of clean data handling and event-driven programming.
+You can also open `index.html` in a browser and view the output in the developer console (F12).
 
 ## Author
 
